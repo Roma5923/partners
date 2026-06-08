@@ -1,0 +1,21 @@
+{
+  "short_name": "Partners",
+  "name": "Partners - 스마트한 수행평가 협업 관리",
+  "icons": [
+    {
+      "src": "https://img.icons8.com/fluent/192/id-integrated-circuit-card.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://img.icons8.com/fluent/512/id-integrated-circuit-card.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/index.html",
+  "background_color": "#3b82f6",
+  "theme_color": "#1e40af",
+  "display": "standalone",
+  "orientation": "portrait"
+}
